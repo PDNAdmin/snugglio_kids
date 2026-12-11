@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "../variations/shared.css";
+@import "./shared.css";
 
 /* Variation A2 · Campaign in brand colours, with story-led motion */
 .vx {

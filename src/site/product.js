@@ -1,6 +1,6 @@
 import { boot, RM, gsap, ScrollTrigger, animate, cart, lineKey, scroller, config, escapeHtml, formatPrice, categoryMeta, favs, writeStorage, productCard, bindProducts, flyToCart, toast } from './common.js'
 import './product.css'
-import { SplitText, fine } from '../variations/shared.js'
+import { SplitText, fine } from './shared.js'
 import { whatsapp } from '../lib/whatsapp.js'
 import { asset } from '../lib/svg.js'
 

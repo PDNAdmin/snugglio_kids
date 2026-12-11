@@ -6,3 +6,12 @@ Clothes-and-Hair-Edits/
 
 # Tool caches
 .impeccable/hook.cache.json
+
+# Design variations and older drafts, kept on this computer only
+/variations/
+/src/variations/
+/src/sections/
+/src/main.js
+/src/styles.css
+/svg.html
+/index.js

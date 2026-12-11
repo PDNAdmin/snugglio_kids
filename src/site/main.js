@@ -1,5 +1,5 @@
 import { boot, RM, gsap, ScrollTrigger, animate, config, escapeHtml, productCard, bindProducts } from './common.js'
-import { SplitText, Flip, fitWidth, ticker, splitTitles, fine } from '../variations/shared.js'
+import { SplitText, Flip, fitWidth, ticker, splitTitles, fine } from './shared.js'
 
 boot({ home: true })
 

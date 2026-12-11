@@ -1,6 +1,6 @@
 // Shared by every page of the real site: home, shop, checkout.
 import './site.css'
-import { gsap, ScrollTrigger, animate, photos, links, smooth, reduced, squish, toast } from '../variations/shared.js'
+import { gsap, ScrollTrigger, animate, photos, links, smooth, reduced, squish, toast } from './shared.js'
 import { config } from '../config.js'
 import { cart, lineKey, readStorage, writeStorage } from '../lib/cart.js'
 import { stagger } from 'motion'

@@ -1,6 +1,6 @@
 import { boot, RM, gsap, animate, cart, toast, readStorage, writeStorage, scroller } from './common.js'
 import './checkout.css'
-import { SplitText } from '../variations/shared.js'
+import { SplitText } from './shared.js'
 import { orderMessage, orderTotal, whatsapp } from '../lib/whatsapp.js'
 import { lineHtml, bindLines } from './drawer.js'
 

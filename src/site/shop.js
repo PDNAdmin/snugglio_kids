@@ -1,6 +1,6 @@
 import { boot, RM, gsap, ScrollTrigger, animate, config, escapeHtml, formatPrice, productCard, bindProducts, favs, scroller } from './common.js'
 import './shop.css'
-import { SplitText, Flip, fitWidth, splitTitles } from '../variations/shared.js'
+import { SplitText, Flip, fitWidth, splitTitles } from './shared.js'
 
 boot()
 

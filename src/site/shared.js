@@ -1,4 +1,4 @@
-// Shared bits for the three design variations.
+// Shared helpers for the site: GSAP setup, photos, links, smooth scroll, toast, text effects.
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { SplitText } from 'gsap/SplitText'
