@@ -261,7 +261,7 @@ function syncControls() {
     if (b.getAttribute('aria-pressed') !== String(on) && on && !RM && !first) animate(b.querySelector('.s-cat-tick'), { scale: [0, 1.3, 1], rotate: [-45, 0] }, { duration: 0.45 })
     b.setAttribute('aria-pressed', String(on))
     // Phones: bring the chosen card into view in the sideways rail
-    if (on) { const rail = b.parentElement; if (rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: b.offsetLeft - rail.offsetLeft - 16, behavior: first || RM ? 'auto' : 'smooth' }) }
+    if (on) { const rail = b.parentElement; if (rail.scrollWidth > rail.clientWidth) rail.scrollTo({ left: b.offsetLeft - rail.firstElementChild.offsetLeft, behavior: first || RM ? 'auto' : 'smooth' }) }
   })
   $$('[data-cat-check]').forEach(b => {
     const on = state.cats.has(b.dataset.catCheck)

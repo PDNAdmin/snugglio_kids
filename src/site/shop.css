@@ -36,7 +36,7 @@
 .s-search input:focus { box-shadow: inset 0 0 0 2.5px var(--ink), 0 0 0 5px rgb(242 70 126 / .25); }
 .s-search-icon { position: absolute; left: 18px; top: 50%; translate: 0 -50%; width: 20px; height: 20px; pointer-events: none; transition: color .2s, scale .3s; }
 .s-search:focus-within .s-search-icon { color: var(--pink); scale: 1.1; }
-.s-search-ph { position: absolute; left: 3rem; top: 50%; translate: 0 -50%; color: rgb(42 42 42 / .5); font-weight: 600; pointer-events: none; transition: opacity .2s, translate .3s cubic-bezier(.2,.8,.2,1); }
+.s-search-ph { position: absolute; left: 3rem; right: 1.2rem; top: 50%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; translate: 0 -50%; color: rgb(42 42 42 / .5); font-weight: 600; pointer-events: none; transition: opacity .2s, translate .3s cubic-bezier(.2,.8,.2,1); }
 .s-search input:not(:placeholder-shown) + .s-search-ph { opacity: 0; translate: 12px -50%; }
 .s-kbd { position: absolute; right: 16px; top: 50%; translate: 0 -50%; display: grid; place-items: center; min-width: 26px; height: 26px; border-radius: 8px; background: var(--grey); font: 800 .85rem/1 "Archivo", sans-serif; color: rgb(42 42 42 / .6); pointer-events: none; transition: opacity .2s; }
 .s-search:focus-within .s-kbd, .s-search input:not(:placeholder-shown) ~ .s-kbd { opacity: 0; }
@@ -143,3 +143,8 @@
 /* Personal shopper band */
 .s-shopper { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem; padding: clamp(4rem, 8vw, 7rem) clamp(16px, 3vw, 40px); background: var(--pink); }
 .s-shopper .x-h2 { color: var(--cream); text-shadow: 0 .04em 0 rgb(42 42 42 / .25); }
+
+/* Mobile: the category rail keeps its side gutter when it scrolls */
+.s-cats { scroll-padding-inline: clamp(16px, 3vw, 40px); }
+/* The "/" shortcut hint is only useful with a keyboard */
+@media (hover: none), (max-width: 599px) { .s-kbd { display: none; } }

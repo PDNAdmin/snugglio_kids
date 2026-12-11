@@ -391,3 +391,35 @@
 .x-sizes div { gap: 5px; }
 .x-sizes button { min-height: 36px; padding: 0 .7rem; font-size: .8rem; }
 @media (min-width: 640px) { .x-sizes { top: auto; max-height: calc(100% - 20px); } .x-sizes button { min-height: 40px; font-size: .85rem; } }
+
+/* ---------- Mobile fixes ---------- */
+/* Header: logo stays on one line, cart is an icon with a badge on phones */
+.x-logo { white-space: nowrap; min-width: 0; }
+.x-cart { position: relative; gap: .45rem; }
+.x-cart-ico { width: 26px; height: 26px; flex: none; transition: rotate .3s cubic-bezier(.2,.8,.2,1); }
+.x-cart:hover .x-cart-ico { rotate: -10deg; }
+.x-cart-label { font-weight: 700; }
+@media (max-width: 479px) {
+  .x-logo { font-size: 1.25rem; gap: .4rem; }
+  .x-logo img { width: 30px; height: 30px; }
+  .x-cart { width: 48px; justify-content: center; padding: 0; }
+  .x-cart-label { display: none; }
+  .x-cart span { position: absolute; top: 0; right: -2px; min-width: 21px; height: 21px; padding: 0 5px; font-size: .72rem; box-shadow: 0 0 0 2px var(--cream); }
+}
+@media (max-width: 340px) { .x-logo small { display: none; } }
+
+/* Home shop: header stacks, button gets room */
+@media (max-width: 599px) { .x-shop .x-head { flex-direction: column; align-items: flex-start; } }
+.x-shop-more { margin-top: clamp(1.75rem, 4vw, 3rem); }
+
+/* What we do: tablet tiles are wide, not taller than the screen */
+@media (min-width: 600px) and (max-width: 899px) { .x-tile { aspect-ratio: 16 / 10; } }
+
+/* Footer links wrap neatly */
+@media (max-width: 599px) { .x-foot-row nav { gap: .5rem 1.25rem; } .x-foot-row nav a { min-height: 32px; display: inline-flex; align-items: center; } }
+
+/* Touch: a small press response where desktop has hover */
+@media (hover: none) {
+  .x-prod:active .x-prod-media img { scale: 1.06; }
+  .x-tile:active .x-tile-copy em { translate: 0 -6px; }
+}

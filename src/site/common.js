@@ -218,6 +218,8 @@ function morphs() {
 }
 
 export function boot({ home = false } = {}) {
+  // Phones change height as the address bar hides; don't re-measure every scroll animation for that.
+  ScrollTrigger.config({ ignoreMobileResize: true })
   morphs()
   const m = menu(home)
   photos()

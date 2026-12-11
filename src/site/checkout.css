@@ -86,3 +86,15 @@
 .c-done-close:hover { color: var(--pink); }
 
 .c-footer .x-foot-row { margin-top: 0; }
+
+/* Mobile: steps stay on one row, order lines get room for the name */
+@media (max-width: 599px) {
+  .c-steps { flex-wrap: nowrap; gap: 6px; }
+  .c-steps li { gap: .4rem; padding: 4px 10px 4px 4px; font-size: .8rem; white-space: nowrap; }
+  .c-steps span { width: 26px; height: 26px; font-size: .8rem; }
+}
+@media (max-width: 520px) {
+  .c-lines .line { grid-template-columns: 56px 1fr; }
+  .c-lines .line-thumb { width: 56px; height: 56px; }
+  .c-lines .qty { grid-column: 2; justify-self: start; }
+}

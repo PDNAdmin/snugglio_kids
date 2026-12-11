@@ -71,7 +71,14 @@ function fitMega() {
 }
 fitMega()
 document.fonts.ready.then(() => { fitMega(); ScrollTrigger.refresh() })
-let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fitMega, 150) })
+// Re-fit and re-measure only when the width changes (phones resize the height while scrolling).
+let rt, lastW = innerWidth
+addEventListener('resize', () => {
+  if (innerWidth === lastW) return
+  lastW = innerWidth
+  clearTimeout(rt)
+  rt = setTimeout(() => { fitMega(); ScrollTrigger.refresh() }, 150)
+})
 fitWidth(document.querySelector('[data-word]'))
 ticker(document.querySelector('[data-ticker]'), { duration: 24 })
 
@@ -171,13 +178,13 @@ function whatDeal() {
 /* ---------- 2 · From the UK: the parcel travels, lands, and the photo opens ---------- */
 function ukStory() {
   const frame = document.querySelector('[data-frame]')
-  const startClip = innerWidth <= 700 ? 'inset(32% 22% 32% 22% round 20px)' : 'inset(30% 38% 30% 38% round 24px)'
+  const startClip = () => innerWidth <= 700 ? 'inset(32% 22% 32% 22% round 20px)' : 'inset(30% 38% 30% 38% round 24px)'
   gsap.set('[data-parcel]', { xPercent: -50, yPercent: -50 })
   const tl = gsap.timeline({ scrollTrigger: { trigger: '[data-expand]', start: 'top top', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true } })
   tl.fromTo(frame, { clipPath: startClip }, { clipPath: startClip, duration: 0.01 }, 0)
     .from('[data-pin-uk]', { scale: 0, duration: 0.08, ease: 'back.out(3)' }, 0)
     .fromTo('[data-route]', { drawSVG: '0%' }, { drawSVG: '100%', duration: 0.4, ease: 'none' }, 0.05)
-    .to('[data-parcel]', { motionPath: { path: '#route', align: '#route', alignOrigin: [0.5, 0.5], autoRotate: false }, rotation: 20, duration: 0.4, ease: 'none' }, 0.05)
+    .to('[data-parcel]', { motionPath: { path: '#route', align: '#route', alignOrigin: [0.5, 0.5], autoRotate: false }, rotation: 20, duration: 0.4, ease: 'none', immediateRender: true }, 0.05)
     .to('[data-parcel]', { scale: 0, rotation: 200, duration: 0.08, ease: 'power2.in' }, 0.45)
     .to('[data-route], [data-pin-uk]', { autoAlpha: 0, duration: 0.08 }, 0.47)
     .to(frame, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'power2.inOut', duration: 0.45 }, 0.5)

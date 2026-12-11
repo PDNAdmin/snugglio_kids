@@ -107,3 +107,4 @@
 
 .p-footer .x-foot-row { margin-top: 0; }
 .p-bar-on .toast { bottom: calc(96px + env(safe-area-inset-bottom)); }
+@media (max-width: 359px) { .p-bar-thumb { display: none; } .p-bar { padding-left: 18px; } }
