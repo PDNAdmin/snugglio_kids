@@ -47,5 +47,7 @@ HTML, Tailwind CSS v4 and vanilla JavaScript, built with Vite. GSAP and Motion h
 
 - `src/site/`: the real site. `common.js` is shared by every page; `drawer.js` is the cart drawer. Each page has its own JS and CSS file.
 - `src/lib/`: the cart (localStorage), WhatsApp message builder, scroll and SVG helpers.
+- `build/partials.js`: the header and footer shared by every page. Pages use `<!-- @header -->` and `<!-- @footer -->`, and Vite fills them in.
+- Colours: every colour is a token at the top of `src/site/site.css`. Use `--pink-deep` and `--green-deep` for small text and filled buttons.
 - `public/`: mascots, icons and photos.
 - `BRAND.md`, `ASSET-PROMPTS.md`, `CODEX-PROMPT.md`: brand system and asset notes.
