@@ -1,0 +1,28 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T13:43:47.148Z",
+        "reason": "Claude triage: type sizes live in src/styles.css, not index.html; hero clamp(2.9rem..7.6rem), section titles up to 5rem, body 1.0625rem (ratio >4x). Static HTML scan can't see them."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "variations/a.html",
+          "variations/b.html",
+          "variations/c.html"
+        ],
+        "createdAt": "2026-12-02T16:54:29.995Z",
+        "reason": "Claude triage: variation type sizes live in src/variations/*.css and A hero headline is sized by JS to fill the width (~140px vs 17px body, >8x). Static HTML scan cannot see them."
+      }
+    ]
+  }
+}

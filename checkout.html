@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Checkout | Snuglio Kiddies</title>
+  <meta name="description" content="Check your order and send it to Snuglio Kiddies on WhatsApp.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFFBF2">
+  <link rel="icon" href="%BASE_URL%assets/icon-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="/src/site/checkout.js"></script>
+</head>
+<body class="vx c-body">
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="heart" viewBox="0 0 100 100"><path d="M50 86C20 66 8 48 11 31c3-16 24-21 39-3 15-18 36-13 39 3 3 17-9 35-39 55Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7.5v5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="16.6" r="1.5" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="x-header" data-header>
+    <a href="./index.html" class="x-logo" aria-label="Snuglio Kiddies, home"><img src="%BASE_URL%assets/mascot-hero.svg" alt="" width="34" height="34"><span>Snuglio kiddies<small>Baby store</small></span></a>
+    <nav class="x-nav" aria-label="Main">
+      <a href="./shop.html">Shop</a><a href="./shop.html?cat=skincare">Skincare</a><a href="./shop.html?cat=kidswear">Kids wears</a><a href="./index.html#shopper">Personal shopper</a><a href="./index.html#reviews">Reviews</a>
+    </nav>
+    <div class="x-head-end">
+      <button class="x-cart" type="button" data-cart-open data-cart-target aria-haspopup="dialog" aria-controls="cart" aria-label="Cart, 0 items">Cart <span data-cart-count>0</span></button>
+      <button class="x-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main class="c-main">
+    <div class="c-head">
+      <a class="c-back" href="./shop.html"><svg aria-hidden="true"><use href="#back"/></svg>Keep shopping</a>
+      <h1 class="c-title" data-c-title>Checkout</h1>
+      <ol class="c-steps" aria-label="Checkout steps" data-steps>
+        <li data-step="0"><span>1</span>Your details</li>
+        <li data-step="1"><span>2</span>Delivery</li>
+        <li data-step="2"><span>3</span>Send order</li>
+      </ol>
+    </div>
+
+    <!-- Empty cart -->
+    <section class="c-empty" data-c-empty hidden>
+      <img src="%BASE_URL%assets/mascot-sleep.svg" alt="" width="220" height="220">
+      <h2>Your cart is empty.</h2>
+      <p>Add something for your little one, then come back here.</p>
+      <a class="x-btn x-btn-pink" href="./shop.html">Shop now <svg><use href="#arrow"/></svg></a>
+    </section>
+
+    <div class="c-layout" data-c-layout>
+      <form class="c-form" id="checkout-form" data-form novalidate>
+        <fieldset class="c-card" data-c-in>
+          <legend class="c-card-title"><span>01</span>Your details</legend>
+          <div class="c-field" data-field>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required data-rule="name">
+            <label for="f-name">Full name</label>
+            <svg class="c-ok" aria-hidden="true"><use href="#check"/></svg>
+            <p class="c-err" id="f-name-err" aria-live="polite"></p>
+          </div>
+          <div class="c-field" data-field>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder=" " required data-rule="phone">
+            <label for="f-phone">Phone number (WhatsApp)</label>
+            <svg class="c-ok" aria-hidden="true"><use href="#check"/></svg>
+            <p class="c-err" id="f-phone-err" aria-live="polite"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="c-card" data-c-in>
+          <legend class="c-card-title"><span>02</span>Delivery</legend>
+          <div class="c-field" data-field>
+            <input id="f-address" name="address" type="text" autocomplete="street-address" placeholder=" " required data-rule="address">
+            <label for="f-address">Delivery address</label>
+            <svg class="c-ok" aria-hidden="true"><use href="#check"/></svg>
+            <p class="c-err" id="f-address-err" aria-live="polite"></p>
+          </div>
+          <div class="c-field" data-field>
+            <input id="f-city" name="city" type="text" autocomplete="address-level2" placeholder=" " required data-rule="city">
+            <label for="f-city">City and state</label>
+            <svg class="c-ok" aria-hidden="true"><use href="#check"/></svg>
+            <p class="c-err" id="f-city-err" aria-live="polite"></p>
+          </div>
+          <div class="c-field c-field-area" data-field>
+            <textarea id="f-note" name="note" rows="3" placeholder=" " maxlength="400" data-rule="note"></textarea>
+            <label for="f-note">Note for us (optional)</label>
+            <span class="c-chars" data-chars aria-hidden="true">0/400</span>
+          </div>
+          <button type="button" class="s-switch c-remember" role="switch" aria-checked="true" data-remember>
+            <span class="s-switch-track"><i></i></span>Remember my details on this device
+          </button>
+        </fieldset>
+      </form>
+
+      <aside class="c-summary" aria-labelledby="sum-title" data-c-in>
+        <div class="c-sum-head">
+          <h2 id="sum-title">Your order</h2>
+          <span class="c-sum-count" data-sum-count></span>
+        </div>
+        <ul class="x-lines c-lines" data-sum-lines data-lenis-prevent></ul>
+        <div class="c-total"><span>Total</span><strong data-sum-total></strong></div>
+        <button type="submit" form="checkout-form" class="x-btn x-btn-pink x-btn-block c-send" data-send>
+          <img src="%BASE_URL%assets/icon-chat.svg" alt="" width="26" height="26">Send order on WhatsApp
+        </button>
+        <p class="c-fine">Your order opens in WhatsApp. Send the message to place it.</p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Sent -->
+  <div class="c-done" data-done role="dialog" aria-modal="true" aria-labelledby="done-title" hidden>
+    <div class="c-done-card">
+      <div class="c-done-run" aria-hidden="true"><img src="%BASE_URL%assets/mascot-parcel.svg" alt="" width="150" height="150" data-done-mascot></div>
+      <h2 id="done-title">Almost done!</h2>
+      <p>We opened WhatsApp with your order. Press send in WhatsApp to place it.</p>
+      <div class="c-done-ctas">
+        <a class="x-btn x-btn-ink" href="#" target="_blank" rel="noopener" data-done-again>Open WhatsApp again</a>
+        <button type="button" class="x-btn x-btn-line" data-done-new>I sent it, start a new order</button>
+      </div>
+      <button type="button" class="c-done-close" data-done-close>Back to my order</button>
+    </div>
+  </div>
+
+  <footer class="x-footer c-footer">
+    <div class="x-foot-row">
+      <span>© 2026 Snuglio Kiddies · Baby store</span>
+      <nav aria-label="Footer"><a href="./index.html">Home</a><a href="./shop.html">Shop</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

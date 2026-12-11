@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop | Snuglio Kiddies</title>
+  <meta name="description" content="Shop original baby skincare approved by dermatologists and pediatricians, and stylish kids wears. All from the UK.">
+  <meta name="theme-color" content="#FFFBF2">
+  <meta property="og:title" content="Shop | Snuglio Kiddies">
+  <meta property="og:image" content="%BASE_URL%assets/reviews-post.png">
+  <link rel="icon" href="%BASE_URL%assets/icon-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="/src/site/shop.js"></script>
+</head>
+<body class="vx s-body">
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="heart" viewBox="0 0 100 100"><path d="M50 86C20 66 8 48 11 31c3-16 24-21 39-3 15-18 36-13 39 3 3 17-9 35-39 55Z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  </svg>
+
+  <a class="x-skip" href="#products">Skip to products</a>
+
+  <header class="x-header" data-header>
+    <a href="./index.html" class="x-logo" aria-label="Snuglio Kiddies, home"><img src="%BASE_URL%assets/mascot-hero.svg" alt="" width="34" height="34"><span>Snuglio kiddies<small>Baby store</small></span></a>
+    <nav class="x-nav" aria-label="Main">
+      <a href="./shop.html" aria-current="page">Shop</a><a href="./shop.html?cat=skincare">Skincare</a><a href="./shop.html?cat=kidswear">Kids wears</a><a href="./index.html#shopper">Personal shopper</a><a href="./index.html#reviews">Reviews</a>
+    </nav>
+    <div class="x-head-end">
+      <button class="x-cart" type="button" data-cart-open data-cart-target aria-haspopup="dialog" aria-controls="cart" aria-label="Cart, 0 items">Cart <span data-cart-count>0</span></button>
+      <button class="x-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main class="s-main">
+    <!-- Title + categories -->
+    <section class="s-hero" aria-labelledby="shop-title">
+      <div class="s-hero-top">
+        <div>
+          <p class="x-kicker s-kicker" data-s-in>Shop for your little one</p>
+          <h1 class="s-title" id="shop-title" data-s-title>Shop</h1>
+        </div>
+        <p class="s-hero-note" data-s-in>Original baby skincare and kids wears, all from the UK.</p>
+      </div>
+      <div class="s-cats" role="group" aria-label="Categories" data-cats>
+        <button type="button" class="s-cat" data-cat-card="all" aria-pressed="true">
+          <span class="s-cat-media"><img data-photo="kid-4" src="%BASE_URL%photos/kid-4.jpg" alt="" class="x-cover" style="object-position:50% 25%"></span>
+          <span class="s-cat-copy"><b>All products</b><small data-cat-count="all">0 products</small></span>
+          <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
+        </button>
+        <button type="button" class="s-cat" data-cat-card="skincare" aria-pressed="false">
+          <span class="s-cat-media"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover" style="object-position:50% 55%"></span>
+          <span class="s-cat-copy"><b>Baby skincare</b><small data-cat-count="skincare">0 products</small></span>
+          <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
+        </button>
+        <button type="button" class="s-cat" data-cat-card="kidswear" aria-pressed="false">
+          <span class="s-cat-media"><img data-photo="kidswear" src="%BASE_URL%photos/kidswear.jpg" alt="" class="x-cover" style="object-position:50% 30%"></span>
+          <span class="s-cat-copy"><b>Kids wears</b><small data-cat-count="kidswear">0 products</small></span>
+          <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Browse -->
+    <section class="s-browse" id="products" aria-label="Products">
+      <div class="s-bar" data-bar>
+        <div class="s-bar-in">
+          <div class="s-search" data-search-box>
+            <svg class="s-search-icon" aria-hidden="true"><use href="#search"/></svg>
+            <input id="q" type="text" role="searchbox" inputmode="search" autocomplete="off" spellcheck="false" placeholder=" " data-search aria-label="Search products">
+            <label for="q" class="s-search-ph" aria-hidden="true">Search products</label>
+            <kbd class="s-kbd" aria-hidden="true">/</kbd>
+            <button type="button" class="s-search-clear" data-search-clear aria-label="Clear search" hidden><svg><use href="#close"/></svg></button>
+          </div>
+
+          <div class="s-sort" data-sort>
+            <button type="button" class="s-sort-btn" data-sort-btn aria-haspopup="listbox" aria-expanded="false" aria-controls="sort-list">
+              <span class="s-sort-label">Sort</span><b data-sort-current>Featured</b><svg aria-hidden="true"><use href="#chev"/></svg>
+            </button>
+            <ul class="s-sort-list" id="sort-list" role="listbox" aria-label="Sort products" tabindex="-1" data-sort-list hidden>
+              <li role="option" data-value="featured" aria-selected="true">Featured<svg aria-hidden="true"><use href="#check"/></svg></li>
+              <li role="option" data-value="price-asc" aria-selected="false">Price: low to high<svg aria-hidden="true"><use href="#check"/></svg></li>
+              <li role="option" data-value="price-desc" aria-selected="false">Price: high to low<svg aria-hidden="true"><use href="#check"/></svg></li>
+              <li role="option" data-value="name" aria-selected="false">Name: A to Z<svg aria-hidden="true"><use href="#check"/></svg></li>
+            </ul>
+          </div>
+
+          <button type="button" class="s-filter-btn" data-filters-open aria-controls="filters" aria-expanded="false">
+            <svg aria-hidden="true"><use href="#sliders"/></svg>Filters<span class="s-badge" data-filter-badge hidden>0</span>
+          </button>
+        </div>
+        <div class="s-status">
+          <p class="s-count" aria-live="polite"><b data-result-count>0</b> <span data-result-word>products</span></p>
+          <ul class="s-chips" data-chips aria-label="Active filters"></ul>
+        </div>
+      </div>
+
+      <div class="s-layout">
+        <div class="s-sheet-backdrop" data-sheet-backdrop hidden></div>
+        <aside class="s-filters" id="filters" aria-label="Filters" data-filters>
+          <div class="s-filters-head">
+            <h2>Filters</h2>
+            <button type="button" class="x-icon-btn" data-filters-close aria-label="Close filters"><svg width="22" height="22" aria-hidden="true"><use href="#close"/></svg></button>
+          </div>
+          <div class="s-filters-body" data-lenis-prevent>
+            <fieldset class="s-group">
+              <legend>Category</legend>
+              <div class="s-checks" data-cat-checks>
+                <button type="button" class="s-check" role="checkbox" aria-checked="false" data-cat-check="skincare"><span class="s-box"><svg><use href="#check"/></svg></span>Baby skincare<em data-check-count="skincare">0</em></button>
+                <button type="button" class="s-check" role="checkbox" aria-checked="false" data-cat-check="kidswear"><span class="s-box"><svg><use href="#check"/></svg></span>Kids wears<em data-check-count="kidswear">0</em></button>
+              </div>
+            </fieldset>
+
+            <fieldset class="s-group" data-price-group hidden>
+              <legend>Price</legend>
+              <div class="s-range" data-range>
+                <div class="s-range-track"><i data-range-fill></i></div>
+                <input type="range" data-range-min aria-label="Lowest price">
+                <input type="range" data-range-max aria-label="Highest price">
+              </div>
+              <p class="s-range-values"><span data-range-low></span><span data-range-high></span></p>
+            </fieldset>
+
+            <fieldset class="s-group">
+              <legend>Saved</legend>
+              <button type="button" class="s-switch" role="switch" aria-checked="false" data-saved>
+                <span class="s-switch-track"><i></i></span>Only show saved items
+              </button>
+            </fieldset>
+
+            <button type="button" class="s-clear" data-clear-all>Clear all filters</button>
+          </div>
+          <div class="s-filters-foot">
+            <button type="button" class="x-btn x-btn-ink x-btn-block" data-filters-close><span>Show <span data-sheet-count>0</span> products</span></button>
+          </div>
+        </aside>
+
+        <div class="s-results">
+          <ul class="x-products s-grid" data-grid></ul>
+          <div class="s-empty" data-empty hidden>
+            <img src="%BASE_URL%assets/mascot-shopper.svg" alt="" width="180" height="180" loading="lazy">
+            <h2>Nothing matches yet.</h2>
+            <p>Try another word, or clear your filters.</p>
+            <div class="s-empty-ctas">
+              <button type="button" class="x-btn x-btn-ink" data-clear-all>Clear filters</button>
+              <a class="x-btn x-btn-line" href="#" data-wa="shopper">Ask our personal shopper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal shopper band -->
+    <section class="s-shopper">
+      <h2 class="x-h2" data-split>Can't find it?<br>We'll shop for you.</h2>
+      <a class="x-btn x-btn-ink" href="#" data-wa="shopper">Message us on WhatsApp <svg><use href="#arrow"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="x-footer">
+    <p class="x-word" data-word aria-hidden="true">Snuglio</p>
+    <div class="x-foot-row">
+      <span>© 2026 Snuglio Kiddies · Baby store</span>
+      <nav aria-label="Footer"><a href="./index.html">Home</a><a href="./index.html#shopper">Personal shopper</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variation A2 · Campaign, brand colours | Snuglio Kiddies</title>
+  <link rel="icon" href="/assets/icon-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="/src/variations/a2.js"></script>
+</head>
+<body class="vx">
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 1c.8 6.2 4.8 10.2 11 11-6.2.8-10.2 4.8-11 11-.8-6.2-4.8-10.2-11-11 6.2-.8 10.2-4.8 11-11Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 100 100"><path d="M50 86C20 66 8 48 11 31c3-16 24-21 39-3 15-18 36-13 39 3 3 17-9 35-39 55Z"/></symbol>
+  </svg>
+
+  <header class="x-header">
+    <a href="#top" class="x-logo"><img src="/assets/mascot-hero.svg" alt="" width="34" height="34">Snuglio kiddies</a>
+    <nav class="x-nav" aria-label="Main">
+      <a href="#what">Skincare</a><a href="#what">Kids wears</a><a href="#shopper">Personal shopper</a><a href="#shop">Shop</a>
+    </nav>
+    <a class="x-cart" href="#shop" aria-label="Cart" data-cart-target>Cart <span data-cart-count>0</span></a>
+  </header>
+
+  <!-- Story rail: the star walks the parent through the page -->
+  <nav class="x-rail" aria-label="Page chapters" data-rail>
+    <div class="x-rail-line"><i data-rail-fill></i></div>
+    <img src="/assets/mascot-hero.svg" alt="" class="x-rail-star" data-rail-star width="44" height="44">
+    <ol>
+      <li><a href="#top" data-ch="0">Your little one</a></li>
+      <li><a href="#what" data-ch="1">What we do</a></li>
+      <li><a href="#uk" data-ch="2">From the UK</a></li>
+      <li><a href="#shop" data-ch="3">Shop</a></li>
+      <li><a href="#approved" data-ch="4">Doctor approved</a></li>
+      <li><a href="#shopper" data-ch="5">We shop for you</a></li>
+      <li><a href="#reviews" data-ch="6">Happy parents</a></li>
+    </ol>
+  </nav>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="x-hero" data-chapter="0">
+      <div class="x-strip">
+        <figure class="x-panel" data-panel><img data-photo="kid-1" class="x-cover" style="object-position:50% 30%"></figure>
+        <figure class="x-panel" data-panel><img data-photo="kid-2" class="x-cover" style="object-position:50% 25%"></figure>
+        <figure class="x-panel" data-panel><img data-photo="kid-5" class="x-cover" style="object-position:50% 40%"></figure>
+        <p class="x-stamp" data-stamp>Original from the UK</p>
+        <img src="/assets/mascot-hero.svg" alt="" class="x-hero-star" data-hero-star width="120" height="120">
+      </div>
+      <div class="x-hero-foot">
+        <p class="x-note" data-x-in>For your little one</p>
+        <h1 class="x-mega" aria-label="Safe skin. Stylish kids.">
+          <span class="x-mega-line" data-mega>Safe skin.</span>
+          <span class="x-mega-line x-pink" data-mega>Stylish kids.</span>
+        </h1>
+        <div class="x-hero-row" data-x-in>
+          <p>Baby skincare approved by dermatologists and pediatricians. Stylish kids wears. All original, all from the UK.</p>
+          <div class="x-ctas">
+            <a class="x-btn x-btn-pink" href="#shop">Shop now <svg><use href="#arrow"/></svg></a>
+            <a class="x-btn x-btn-line" href="#" data-wa="general">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="x-ticker" aria-label="Doctor approved skincare. Original from the UK. Stylish kids wears. Personal shopper.">
+      <div class="x-track" data-ticker aria-hidden="true">
+        <span>Doctor approved skincare <svg><use href="#spark"/></svg> Original from the UK <svg><use href="#spark"/></svg> Stylish kids wears <svg><use href="#spark"/></svg> Personal shopper <svg><use href="#spark"/></svg>&nbsp;</span>
+        <span>Doctor approved skincare <svg><use href="#spark"/></svg> Original from the UK <svg><use href="#spark"/></svg> Stylish kids wears <svg><use href="#spark"/></svg> Personal shopper <svg><use href="#spark"/></svg>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- WHAT WE DO: the three cards deal out from one pile -->
+    <section class="x-what" id="what" data-chapter="1">
+      <div class="x-what-pin" data-what-pin>
+        <div class="x-head">
+          <h2 class="x-h2" data-split>What we do</h2>
+          <p class="x-count"><span data-count>0</span>/03</p>
+        </div>
+        <div class="x-tiles" data-tiles>
+          <a class="x-tile" href="#shop" data-tile>
+            <div class="x-tile-media"><img data-photo="skincare" class="x-cover" data-inner style="object-position:50% 55%"></div>
+            <div class="x-tile-copy"><span>01</span><h3>Baby skincare</h3><p>Approved by dermatologists and pediatricians.</p><em>Shop skincare <svg><use href="#arrow"/></svg></em></div>
+          </a>
+          <a class="x-tile" href="#shop" data-tile>
+            <div class="x-tile-media"><img data-photo="kidswear" class="x-cover" data-inner style="object-position:50% 35%"></div>
+            <div class="x-tile-copy"><span>02</span><h3>Kids wears</h3><p>Stylish clothes for boys and girls.</p><em>Shop kids wears <svg><use href="#arrow"/></svg></em></div>
+          </a>
+          <a class="x-tile" href="#shopper" data-tile>
+            <div class="x-tile-media"><img data-photo="shopper" class="x-cover" data-inner style="object-position:55% 50%"></div>
+            <div class="x-tile-copy"><span>03</span><h3>Personal shopper</h3><p>Tell us what you need. We shop for it.</p><em>How it works <svg><use href="#arrow"/></svg></em></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UK: a parcel flies in from the UK, then the photo opens to full screen -->
+    <section class="x-expand" id="uk" data-expand data-chapter="2">
+      <div class="x-expand-pin">
+        <p class="x-slide x-slide-1" aria-hidden="true">Original</p>
+        <svg class="x-route" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+          <path id="route" d="M80 120C220 20 360 60 380 160S460 300 500 300" fill="none" stroke="#2A2A2A" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" data-route/>
+        </svg>
+        <p class="x-pin" data-pin-uk>UK</p>
+        <img src="/assets/icon-uk-parcel.svg" alt="" class="x-parcel" data-parcel width="90" height="90">
+        <div class="x-expand-frame" data-frame>
+          <img data-photo="siblings" class="x-cover" data-frame-img style="object-position:50% 35%">
+          <div class="x-expand-copy" data-frame-copy>
+            <h2>100% original.<br>From the UK.</h2>
+            <p>Every product is authentic and sourced from the UK.</p>
+          </div>
+        </div>
+        <p class="x-slide x-slide-2" aria-hidden="true">From the UK</p>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="x-section" id="shop" data-chapter="3">
+      <div class="x-head">
+        <h2 class="x-h2" data-split>Shop</h2>
+        <a class="x-link" href="#" data-wa="general">Ask about a product <svg><use href="#arrow"/></svg></a>
+      </div>
+      <ul class="x-products" data-products></ul>
+    </section>
+
+    <!-- DOCTOR APPROVED: the photo changes with each point -->
+    <section class="x-approved" id="approved" data-chapter="4">
+      <div class="x-approved-photo">
+        <img data-photo="skincare" class="x-cover x-ap" data-ap="0" style="object-position:50% 55%">
+        <img data-photo="kid-3" class="x-cover x-ap" data-ap="1" style="object-position:50% 30%">
+        <img data-photo="family" class="x-cover x-ap" data-ap="2" style="object-position:50% 30%">
+        <p class="x-ap-label" data-ap-label>Dermatologists</p>
+      </div>
+      <div class="x-approved-copy">
+        <p class="x-kicker">Baby skincare</p>
+        <h2 class="x-h2 x-h2-xl" data-split>Approved by doctors.</h2>
+        <ol class="x-list">
+          <li data-li><span class="x-check"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" data-ring/><path d="m14 25 7 7 13-15" data-tick/></svg></span><div><h3>Dermatologists</h3><p>Skin doctors approve our baby skincare.</p></div></li>
+          <li data-li><span class="x-check"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" data-ring/><path d="m14 25 7 7 13-15" data-tick/></svg></span><div><h3>Pediatricians</h3><p>Children's doctors approve it too.</p></div></li>
+          <li data-li><span class="x-check"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" data-ring/><path d="m14 25 7 7 13-15" data-tick/></svg></span><div><h3>Original</h3><p>Authentic products, sourced from the UK.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PERSONAL SHOPPER: how it works, as a chat -->
+    <section class="x-shopper" id="shopper" data-chapter="5">
+      <div class="x-shopper-in">
+        <div>
+          <h2 class="x-h2 x-h2-xl" data-split>Can't find it?<br>We'll shop for you.</h2>
+          <a class="x-btn x-btn-ink" href="#" data-wa="shopper">Message us on WhatsApp <svg><use href="#arrow"/></svg></a>
+        </div>
+        <div class="x-chat" data-chat aria-label="How it works">
+          <div class="x-chat-head"><img src="/assets/mascot-hero.svg" alt="" width="40" height="40"><div><b>Snuglio Kiddies</b><small>How it works</small></div></div>
+          <p class="x-msg me" data-msg>Hi! Can you help me find something for my child?</p>
+          <p class="x-msg them" data-msg>Tell us what your child needs.</p>
+          <p class="x-typing" data-typing aria-hidden="true"><i></i><i></i><i></i></p>
+          <p class="x-msg them" data-msg>We'll find it for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS / ENDING -->
+    <section class="x-reviews" id="reviews" data-chapter="6">
+      <div class="x-hearts" aria-hidden="true" data-hearts></div>
+      <figure class="x-end-photo" data-end-photo><img data-photo="kid-3" class="x-cover" style="object-position:50% 30%"></figure>
+      <p class="x-kicker">Customer reviews</p>
+      <h2 class="x-h2 x-h2-xl" data-split>Happy parents.<br>Happy babies.</h2>
+      <a class="x-btn x-btn-ink" href="#" data-ig>See our reviews on Instagram <svg><use href="#arrow"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="x-footer">
+    <p class="x-word" data-word>Snuglio</p>
+    <div class="x-foot-row">
+      <span>© 2026 Snuglio Kiddies · Baby store</span>
+      <nav aria-label="Footer"><a href="#shop">Shop</a><a href="#shopper">Personal shopper</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

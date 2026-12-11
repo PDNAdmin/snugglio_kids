@@ -1,0 +1,38 @@
+/* Shared by all variations */
+html { overflow-x: hidden; overflow-x: clip; }
+body { overflow-x: hidden; overflow-x: clip; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+img, svg { display: block; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 10px; }
+
+/* Empty photo slot: tells you exactly which photo goes here */
+.ph-empty {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  color: rgb(0 0 0 / .22); overflow: hidden;
+}
+.ph-empty svg { width: 78%; height: auto; fill: currentColor; margin-bottom: -2px; }
+.ph-empty span {
+  position: absolute; left: 50%; top: 14px; transform: translateX(-50%);
+  max-width: calc(100% - 20px); width: max-content;
+  background: rgb(255 255 255 / .92); color: #1d1d1d; border-radius: 999px;
+  font: 700 12px/1.2 "DM Sans", system-ui, sans-serif; padding: .45rem .8rem; text-align: center;
+}
+.ph-empty small { display: block; font-weight: 500; opacity: .6; font-size: 10.5px; margin-top: 2px; }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: 24px; z-index: 90; translate: -50% 0;
+  background: #1d1d1d; color: #fff; font: 700 15px/1 "DM Sans", sans-serif;
+  padding: .95rem 1.4rem; border-radius: 999px; opacity: 0; pointer-events: none;
+}
+
+/* Variation switcher */
+.v-switch {
+  position: fixed; left: 16px; bottom: 16px; z-index: 95; display: flex; gap: 4px; padding: 5px;
+  background: #1d1d1d; border-radius: 999px; box-shadow: 0 10px 30px rgb(0 0 0 / .25);
+  font: 700 14px/1 "DM Sans", sans-serif;
+}
+.v-switch a { display: grid; place-items: center; min-width: 40px; height: 40px; padding: 0 .7rem; border-radius: 999px; color: #fff; }
+.v-switch a[aria-current] { background: #fff; color: #1d1d1d; }
+.v-switch a:hover:not([aria-current]) { background: rgb(255 255 255 / .15); }

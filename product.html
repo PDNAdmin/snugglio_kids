@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Product | Snuglio Kiddies</title>
+  <meta name="description" content="Original baby skincare and kids wears from the UK, at Snuglio Kiddies.">
+  <meta name="theme-color" content="#FFFBF2">
+  <link rel="icon" href="%BASE_URL%assets/icon-star.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="/src/site/product.js"></script>
+</head>
+<body class="vx p-body">
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="heart" viewBox="0 0 100 100"><path d="M50 86C20 66 8 48 11 31c3-16 24-21 39-3 15-18 36-13 39 3 3 17-9 35-39 55Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="chev-r" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="x-header" data-header>
+    <a href="./index.html" class="x-logo" aria-label="Snuglio Kiddies, home"><img src="%BASE_URL%assets/mascot-hero.svg" alt="" width="34" height="34"><span>Snuglio kiddies<small>Baby store</small></span></a>
+    <nav class="x-nav" aria-label="Main">
+      <a href="./shop.html">Shop</a><a href="./shop.html?cat=skincare">Skincare</a><a href="./shop.html?cat=kidswear">Kids wears</a><a href="./index.html#shopper">Personal shopper</a><a href="./index.html#reviews">Reviews</a>
+    </nav>
+    <div class="x-head-end">
+      <button class="x-cart" type="button" data-cart-open data-cart-target aria-haspopup="dialog" aria-controls="cart" aria-label="Cart, 0 items">Cart <span data-cart-count>0</span></button>
+      <button class="x-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main class="p-main">
+    <!-- Unknown product -->
+    <section class="p-missing" data-pd-missing hidden>
+      <img src="%BASE_URL%assets/mascot-shopper.svg" alt="" width="220" height="220">
+      <h1>We can't find that product.</h1>
+      <p>It may have been moved. Have a look in the shop, or ask us on WhatsApp.</p>
+      <div class="p-missing-ctas">
+        <a class="x-btn x-btn-pink" href="./shop.html">Go to the shop <svg><use href="#arrow"/></svg></a>
+        <a class="x-btn x-btn-line" href="#" data-wa="shopper">Ask our personal shopper</a>
+      </div>
+    </section>
+
+    <div data-pd>
+      <nav class="p-crumbs" aria-label="Breadcrumb" data-pd-in>
+        <a href="./shop.html">Shop</a><svg aria-hidden="true"><use href="#chev-r"/></svg>
+        <a href="./shop.html" data-pd-cat-link></a><svg aria-hidden="true"><use href="#chev-r"/></svg>
+        <span aria-current="page" data-pd-crumb></span>
+      </nav>
+
+      <article class="p-hero">
+        <div class="p-gallery">
+          <div class="p-media" data-pd-media>
+            <div class="p-media-inner" data-pd-tilt></div>
+            <button class="x-fav p-fav" type="button" data-pd-fav aria-pressed="false">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86C20 66 8 48 11 31c3-16 24-21 39-3 15-18 36-13 39 3 3 17-9 35-39 55Z" stroke="#2A2A2A" stroke-width="8" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="p-thumbs" data-pd-thumbs aria-label="Product photos" hidden></ul>
+        </div>
+
+        <div class="p-info">
+          <p class="p-tag" data-pd-in><span data-pd-cat></span></p>
+          <h1 class="p-title" data-pd-name></h1>
+          <p class="p-price" data-pd-in data-pd-price></p>
+
+          <div class="p-size" data-pd-size hidden>
+            <div class="p-size-head"><span id="size-label">Size</span><span class="p-size-msg" data-pd-size-msg aria-live="polite"></span></div>
+            <div class="p-size-opts" role="radiogroup" aria-labelledby="size-label" data-pd-sizes></div>
+          </div>
+          <div class="p-buy" data-pd-in>
+            <div class="p-qty" role="group" aria-label="Quantity">
+              <button type="button" data-pd-dec aria-label="One less">−</button>
+              <output data-pd-qty aria-live="polite">1</output>
+              <button type="button" data-pd-inc aria-label="One more">+</button>
+            </div>
+            <button type="button" class="x-btn x-btn-pink p-add" data-pd-add>
+              <span class="p-add-label" data-pd-add-label>Add to cart</span>
+            </button>
+          </div>
+          <a class="x-btn x-btn-ink x-btn-block p-now" href="./checkout.html" data-pd-in data-pd-now>Buy now <svg><use href="#arrow"/></svg></a>
+          <p class="p-incart" data-pd-incart hidden>
+            <svg aria-hidden="true"><use href="#check"/></svg><span data-pd-incart-text></span>
+            <button type="button" data-cart-open>View cart</button>
+          </p>
+
+          <ul class="p-points" data-pd-points></ul>
+
+          <section class="p-about" data-pd-about hidden data-pd-in>
+            <h2>About this product</h2>
+            <p data-pd-desc></p>
+          </section>
+
+          <a class="p-ask" href="#" data-pd-ask data-pd-in>
+            <img src="%BASE_URL%assets/icon-chat.svg" alt="" width="34" height="34">
+            <span><b>Have a question?</b> Ask us about this product on WhatsApp.</span>
+            <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <section class="p-more" aria-labelledby="more-title">
+        <div class="p-more-head">
+          <h2 class="p-more-title" id="more-title" data-pd-more-title>You may also like</h2>
+          <a class="x-btn x-btn-line" href="./shop.html" data-pd-more-link>See all <svg><use href="#arrow"/></svg></a>
+        </div>
+        <ul class="x-products p-grid" data-pd-grid></ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- Add bar that stays on screen once the main button scrolls away -->
+  <div class="p-bar" data-pd-bar aria-hidden="true" hidden>
+    <span class="p-bar-thumb" data-pd-bar-thumb></span>
+    <div class="p-bar-text"><b data-pd-bar-name></b><span data-pd-bar-price></span></div>
+    <button type="button" class="x-btn x-btn-pink" data-pd-bar-add tabindex="-1">Add to cart</button>
+  </div>
+
+  <footer class="x-footer p-footer">
+    <div class="x-foot-row">
+      <span>© 2026 Snuglio Kiddies · Baby store</span>
+      <nav aria-label="Footer"><a href="./index.html">Home</a><a href="./shop.html">Shop</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

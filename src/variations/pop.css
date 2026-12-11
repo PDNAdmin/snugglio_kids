@@ -1,0 +1,245 @@
+@import "tailwindcss";
+@import "./shared.css";
+
+/* Variation A · Pop Arch — bright mixed palette, plum ink */
+.va {
+  --cream: #FFF7EA; --pink: #FF3D8B; --sun: #FFC531; --orange: #FF6B2C; --teal: #13C4A3; --lilac: #A98BFF; --plum: #2E1A47;
+  background: var(--cream); color: var(--plum);
+  font-family: "DM Sans", system-ui, sans-serif; font-size: 17px; line-height: 1.5;
+}
+.va em { font-style: normal; color: var(--pink); }
+.c-pink { background: var(--pink); } .c-sun { background: var(--sun); } .c-teal { background: var(--teal); }
+.c-orange { background: var(--orange); } .c-lilac { background: var(--lilac); }
+
+.a-btn {
+  display: inline-flex; align-items: center; gap: .55rem; min-height: 56px; padding: 0 1.7rem;
+  border-radius: 999px; font-weight: 700; font-size: 1.125rem; border: 2.5px solid var(--plum);
+  box-shadow: 0 5px 0 var(--plum); transition: box-shadow .2s, translate .2s;
+}
+.a-btn:active { translate: 0 4px; box-shadow: 0 1px 0 var(--plum); }
+.a-btn img { width: 24px; height: 24px; margin-left: -.3rem; }
+.a-btn-pink { background: var(--pink); color: #fff; }
+.a-btn-white { background: #fff; color: var(--plum); }
+
+/* Header */
+.a-header {
+  position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 14px clamp(16px, 4vw, 48px); background: color-mix(in srgb, var(--cream) 82%, transparent); backdrop-filter: blur(12px);
+}
+.a-logo { font: 700 1.55rem/1 "Fredoka", sans-serif; color: var(--pink); display: flex; flex-direction: column; }
+.a-logo small { font: 500 .7rem/1 "DM Sans", sans-serif; color: var(--plum); margin-top: 3px; letter-spacing: .04em; text-align: center; }
+.a-nav { display: none; gap: 2rem; font-weight: 500; }
+.a-nav a { position: relative; }
+.a-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 3px; border-radius: 3px; background: var(--pink); scale: 0 1; transform-origin: left; transition: scale .35s cubic-bezier(.2,.8,.2,1); }
+.a-nav a:hover::after { scale: 1 1; }
+@media (min-width: 1000px) { .a-nav { display: flex; } }
+.a-cart { display: flex; align-items: center; gap: .4rem; height: 48px; padding: 0 .5rem 0 .9rem; border-radius: 999px; background: var(--orange); border: 2.5px solid var(--plum); }
+.a-cart img { width: 26px; height: 26px; }
+.a-cart span { display: grid; place-items: center; min-width: 30px; height: 30px; border-radius: 99px; background: #fff; font-weight: 700; }
+
+/* Hero */
+.a-hero { position: relative; padding: 104px 0 0; text-align: center; overflow: hidden; }
+.a-hero-top { position: relative; z-index: 2; padding-inline: 20px; }
+.a-pill { display: inline-flex; align-items: center; gap: .5rem; padding: .35rem 1rem .35rem .35rem; background: #fff; border: 2px solid var(--plum); border-radius: 999px; font-weight: 700; font-size: .95rem; }
+.a-pill-mascot { width: 34px; height: 34px; }
+.a-title { font: 700 clamp(2.9rem, 6vw, 6.2rem)/.92 "Fredoka", sans-serif; letter-spacing: -.03em; margin-top: 1rem; }
+.a-title > span { display: block; }
+.a-l1 { color: var(--pink); }
+.a-hi { position: relative; display: inline-block; color: var(--plum); z-index: 0; }
+.a-hi::before { content: ""; position: absolute; z-index: -1; inset: .18em -.1em .02em; background: var(--sun); border-radius: .2em; rotate: -2deg; }
+.a-l3 { color: var(--orange); }
+.a-lede { max-width: 30rem; margin: 1.25rem auto 0; font-size: clamp(1.05rem, 1.4vw, 1.25rem); }
+.a-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; margin-top: 1.4rem; }
+
+.a-doodles .d { position: absolute; z-index: 1; }
+.d1 { width: 70px; left: 8%; top: 22%; } .d2 { width: 56px; right: 9%; top: 20%; }
+.d3 { width: 110px; left: 5%; top: 52%; } .d4 { width: 44px; right: 14%; top: 50%; } .d5 { width: 96px; right: 4%; top: 64%; }
+@media (max-width: 700px) { .d3, .d5 { display: none; } .d1 { top: 14%; left: 2%; width: 44px } .d2 { top: 13%; right: 3%; width: 40px } }
+
+/* Arch of kids */
+.a-arch { position: relative; z-index: 2; display: flex; justify-content: center; align-items: flex-end; gap: clamp(8px, 1.4vw, 22px); margin-top: clamp(1.75rem, 3vw, 2.5rem); padding: 0 12px; height: clamp(240px, 26vw, 400px); }
+.a-card {
+  position: relative; flex: 0 0 auto; width: clamp(130px, 15vw, 230px); aspect-ratio: 4 / 5;
+  border-radius: 40px 40px 28px 28px; border: 3px solid var(--plum); overflow: visible; will-change: transform;
+}
+.a-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none; }
+.a-kid { position: absolute; left: 50%; bottom: 0; translate: -50% 0; width: 104%; height: 112%; object-fit: contain; object-position: bottom; border-radius: 0 0 26px 26px; }
+.a-kid.ph-empty { width: 100%; height: 100%; translate: -50% 0; border-radius: 36px 36px 25px 25px; }
+@media (max-width: 700px) { .a-card:nth-child(1), .a-card:nth-child(5) { display: none; } }
+
+/* Strips */
+.a-strips { position: relative; z-index: 3; height: 150px; margin-top: 10px; }
+.a-strip { position: absolute; left: -5%; right: -5%; overflow: hidden; border-block: 3px solid var(--plum); }
+.s-pink { top: 30px; background: var(--pink); color: #fff; rotate: -3deg; z-index: 2; }
+.s-sun { top: 52px; background: var(--sun); color: var(--plum); rotate: 2.5deg; }
+.a-track { display: flex; width: max-content; padding: .8rem 0; }
+.a-track span { font: 700 clamp(1.3rem, 2.6vw, 2.1rem)/1 "Fredoka", sans-serif; white-space: nowrap; }
+
+/* Sections */
+.a-section { padding: clamp(5rem, 10vw, 8rem) clamp(16px, 4vw, 48px) 0; max-width: 1360px; margin: 0 auto; }
+.a-h2 { font: 700 clamp(2.5rem, 6vw, 5rem)/1 "Fredoka", sans-serif; letter-spacing: -.02em; }
+.a-h2.light { color: #fff; } .a-h2.light em { color: var(--sun); }
+
+.a-cats { display: grid; gap: 1.25rem; margin-top: 2.5rem; perspective: 1200px; }
+@media (min-width: 860px) { .a-cats { grid-template-columns: repeat(3, 1fr); } }
+.a-cat {
+  position: relative; display: flex; flex-direction: column; padding: 1.4rem; min-height: 460px; border-radius: 34px; border: 3px solid var(--plum);
+  color: #fff; overflow: hidden; transform-style: preserve-3d; will-change: transform;
+}
+.a-cat-photo { position: relative; flex: 1; min-height: 260px; margin: 0 -1.4rem 1rem; }
+.a-cat-photo .a-kid { width: 92%; height: 100%; border-radius: 0; }
+.a-cat-photo.round { margin: 2.6rem .6rem 1.2rem; border-radius: 26px; overflow: hidden; border: 3px solid var(--plum); }
+.a-fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.a-cat-title { font: 700 2.3rem/1 "Fredoka", sans-serif; }
+.a-cat-line { font-weight: 500; margin-top: .35rem; }
+.a-cat-arrow { position: absolute; top: 1rem; right: 1rem; z-index: 2; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: #fff; color: var(--plum); border: 2.5px solid var(--plum); transition: rotate .4s cubic-bezier(.2,.8,.2,1); }
+.a-cat-arrow svg { width: 22px; height: 22px; }
+.a-cat:hover .a-cat-arrow { rotate: 45deg; }
+
+/* Shop */
+.a-shop-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem; }
+.a-products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 22px); margin-top: 2.5rem; }
+@media (min-width: 1000px) { .a-products { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.a-prod { background: #fff; border-radius: 26px; border: 2.5px solid var(--plum); overflow: hidden; display: flex; flex-direction: column; }
+.a-prod-media { aspect-ratio: 1; display: grid; place-items: center; border-bottom: 2.5px solid var(--plum); }
+.a-prod-media img { width: 46%; }
+.a-prod-body { padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .25rem; flex: 1; }
+.a-prod-tag { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); }
+.a-prod-name { font: 600 1.2rem/1.15 "Fredoka", sans-serif; }
+.a-prod-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: .5rem; font-weight: 700; font-size: .95rem; }
+.a-add { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--pink); color: #fff; border: 2.5px solid var(--plum); cursor: pointer; }
+.a-add svg { width: 22px; height: 22px; }
+
+/* Why band */
+.a-why { margin-top: clamp(5rem, 10vw, 8rem); background: var(--orange); display: grid; gap: 2.5rem; padding: clamp(3rem, 7vw, 6rem) clamp(16px, 4vw, 48px); align-items: center; }
+@media (min-width: 900px) { .a-why { grid-template-columns: 1fr 1fr; } }
+.a-why-photo { position: relative; aspect-ratio: 4 / 4.4; border-radius: 300px 300px 36px 36px; overflow: hidden; border: 3px solid var(--plum); background: var(--sun); }
+.a-acc { margin-top: 2rem; display: flex; flex-direction: column; gap: .8rem; }
+.a-acc-item { background: var(--cream); border: 2.5px solid var(--plum); border-radius: 24px; overflow: hidden; }
+.a-acc-item button { width: 100%; display: flex; align-items: center; gap: .9rem; padding: 1rem 1.2rem; font: 700 1.5rem/1 "Fredoka", sans-serif; text-align: left; cursor: pointer; }
+.a-acc-item button img { width: 40px; height: 40px; }
+.a-acc-item i { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; background: var(--plum); position: relative; flex: none; }
+.a-acc-item i::before, .a-acc-item i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 2.5px; background: #fff; translate: -50% -50%; transition: rotate .3s; }
+.a-acc-item i::after { rotate: 90deg; }
+.a-acc-item.is-open i::after { rotate: 0deg; }
+.a-acc-body { height: 0; overflow: hidden; }
+.a-acc-item.is-open .a-acc-body { height: auto; }
+.a-acc-body p { padding: 0 1.2rem 1.2rem 4.3rem; font-size: 1.05rem; }
+
+/* Shopper */
+.a-shopper-card { display: grid; gap: 2rem; align-items: center; background: var(--sun); border: 3px solid var(--plum); border-radius: 44px; padding: clamp(1.75rem, 5vw, 4rem); }
+@media (min-width: 900px) { .a-shopper-card { grid-template-columns: 1.1fr .9fr; } }
+.a-shopper-card .a-lede { margin: 1.25rem 0 2rem; }
+.a-shopper-art { position: relative; }
+.a-blob { position: relative; aspect-ratio: 3 / 2.3; border-radius: 46% 54% 42% 58% / 55% 45% 55% 45%; overflow: hidden; border: 3px solid var(--plum); background: var(--teal); }
+.a-shopper-mascot { position: absolute; width: 38%; right: -6%; bottom: -14%; }
+
+/* Reviews */
+.a-reviews { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding-bottom: 6rem; }
+.a-rev-title { font: 700 clamp(3rem, 10vw, 8rem)/.9 "Fredoka", sans-serif; letter-spacing: -.03em; }
+.a-rev-title span:first-child { color: var(--pink); } .a-rev-title span:last-child { color: var(--teal); }
+.a-stars { display: flex; gap: .4rem; } .a-stars svg { width: clamp(34px, 5vw, 56px); aspect-ratio: 1; height: auto; }
+
+/* Footer */
+.a-footer { background: var(--plum); color: var(--cream); padding: 4rem clamp(16px, 4vw, 48px) 2rem; overflow: hidden; }
+.a-foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; align-items: center; }
+.a-tag { font: 400 clamp(1.8rem, 3.4vw, 2.6rem)/1 "Gochi Hand", cursive; display: flex; align-items: center; gap: .4em; }
+.a-tag svg { width: .9em; height: .9em; }
+.a-foot-top nav { display: flex; flex-wrap: wrap; gap: 1.5rem; font-weight: 500; }
+.a-word { font: 700 15.4vw/.85 "Fredoka", sans-serif; letter-spacing: -.04em; color: var(--pink); margin: 3rem 0 1.5rem; white-space: nowrap; }
+.a-copy { font-size: .9rem; opacity: .7; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-a-in], .js .a-title > span { visibility: hidden; }
+}
+
+/* The real photos keep their backgrounds, so they fill their frames instead of standing on them */
+.a-card { overflow: hidden; }
+.a-kid { left: 0; top: 0; translate: none; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; border-radius: inherit; }
+.a-cat-photo .a-kid { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+
+/* ---------- Layout pass ---------- */
+
+/* Hero: the whole story (promise + arch of kids) fits in one screen */
+.a-hero { min-height: 100svh; display: flex; flex-direction: column; padding-top: 96px; }
+.a-title { font-size: clamp(2.5rem, 5.2vw, 5.6rem); line-height: .95; }
+.a-lede { margin-top: 1rem; }
+.a-ctas { margin-top: 1.25rem; }
+.a-arch { flex: 1; min-height: clamp(220px, 24vw, 330px); height: auto; margin-top: clamp(1.25rem, 2.5vw, 2rem); padding-bottom: 8px; }
+.a-card { width: clamp(118px, 12.5vw, 200px); }
+@media (max-width: 700px) {
+  .a-title { font-size: clamp(2.3rem, 10.5vw, 2.9rem); }
+  .a-arch { min-height: 200px; }
+}
+
+/* Strips sit snug under the arch; less dead space after them */
+.a-strips { height: 120px; margin-top: -6px; }
+.a-strips + .a-section { padding-top: clamp(2.5rem, 5vw, 4rem); }
+
+/* What we do: three matching cards, photo inset with the same frame */
+.a-cat { min-height: 0; padding: 1rem 1rem 1.4rem; }
+.a-cat-photo, .a-cat-photo.round { flex: none; aspect-ratio: 4 / 3.3; min-height: 0; margin: 0 0 1.2rem; border-radius: 24px; overflow: hidden; border: 3px solid var(--plum); background: rgb(255 255 255 / .25); }
+.a-cat-title { font-size: clamp(1.9rem, 2.6vw, 2.3rem); padding-inline: .3rem; }
+.a-cat-line { padding-inline: .3rem; }
+.a-cat-arrow { top: 1.6rem; right: 1.6rem; }
+
+/* Shop */
+.a-shop-head .a-btn { min-height: 50px; font-size: 1rem; }
+@media (max-width: 520px) {
+  .a-prod-row { flex-direction: column; align-items: flex-start; gap: .6rem; }
+}
+
+/* Why: photo no taller than the screen */
+.a-why { padding-block: clamp(3rem, 6vw, 5rem); }
+.a-why-photo { width: 100%; max-width: 560px; max-height: 78svh; justify-self: center; aspect-ratio: 4 / 4.6; }
+@media (max-width: 899px) { .a-why-photo { max-width: 420px; } }
+
+/* Shopper */
+@media (max-width: 520px) {
+  .a-shopper-card .a-btn { font-size: 1rem; padding: 0 1.2rem; }
+  .a-shopper-mascot { width: 34%; right: -2%; bottom: -10%; }
+}
+
+/* Reviews: words on one side, her real Instagram post on the other */
+.a-reviews { display: grid; gap: clamp(2.5rem, 5vw, 4rem); align-items: center; text-align: left; padding-bottom: clamp(5rem, 9vw, 7rem); }
+@media (min-width: 900px) { .a-reviews { grid-template-columns: 1.1fr .9fr; } }
+.a-rev-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 1.3rem; }
+.a-rev-title { font-size: clamp(3rem, 7vw, 6rem); }
+.a-rev-title span { display: block; }
+.a-rev-copy .a-lede { margin: 0; }
+.a-post { display: block; width: min(100%, 460px); justify-self: center; rotate: 4deg; border: 3px solid var(--plum); border-radius: 28px; overflow: hidden; box-shadow: 10px 12px 0 var(--plum); transition: rotate .5s cubic-bezier(.2,.8,.2,1), translate .5s cubic-bezier(.2,.8,.2,1); }
+.a-post:hover { rotate: 0deg; translate: 0 -6px; }
+.a-post img { display: block; width: 100%; height: auto; }
+
+/* Footer: wordmark sized to fit exactly, tidy tagline on phones */
+.a-word-wrap { margin: 2.5rem 0 1.25rem; }
+.a-word { margin: 0; font-size: 15vw; }
+@media (max-width: 600px) {
+  .a-tag { font-size: 1.7rem; flex-wrap: wrap; }
+  .a-foot-top nav { gap: 1rem 1.4rem; }
+}
+
+/* Layout pass 2 */
+/* Desktop hero: tighter type, room under the arch for the dropped outer cards */
+.a-title { font-size: clamp(2.5rem, 4.6vw, 4.9rem); margin-top: .8rem; }
+.a-lede { max-width: 36rem; }
+.a-arch { padding-bottom: clamp(24px, 8vw, 118px); min-height: 0; }
+.a-card { width: clamp(118px, 12vw, 185px); }
+/* Phones: no forced full-screen height, the kids follow the buttons directly */
+@media (max-width: 700px) {
+  .a-hero { min-height: 0; padding-top: 88px; }
+  .a-title { font-size: clamp(2.3rem, 10.5vw, 2.9rem); }
+  .a-arch { flex: none; height: auto; min-height: 0; margin-top: 2.25rem; padding-bottom: 28px; }
+  .a-card { width: 31vw; }
+}
+/* Reviews post: crop off the bit of Instagram UI along the bottom edge */
+.a-post img { aspect-ratio: 895 / 850; object-fit: cover; object-position: top; }
+/* Footer wordmark: keep the descender of the g */
+.a-word { line-height: 1; padding-bottom: .06em; }
+.a-word > div { padding-bottom: .16em; margin-bottom: -.16em; }
+
+/* Hero cards are visible from the first paint, already in their arch (no fly-in) */
+.a-card:nth-child(1) { transform: translateY(72px) rotate(-14deg); }
+.a-card:nth-child(2) { transform: translateY(18px) rotate(-7deg); }
+.a-card:nth-child(4) { transform: translateY(18px) rotate(7deg); }
+.a-card:nth-child(5) { transform: translateY(72px) rotate(14deg); }

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# Original full-size photos, kept on this computer only
+Clothes-and-Hair-Edits/
+
+# Tool caches
+.impeccable/hook.cache.json
