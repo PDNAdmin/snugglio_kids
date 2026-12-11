@@ -20,7 +20,12 @@ function placePill(animated) {
 function setFilter(cat) {
   if (cat === filter) return
   filter = cat
-  tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.tab === cat)))
+  tabs.forEach(t => {
+    const on = t.dataset.tab === cat
+    t.setAttribute('aria-selected', String(on))
+    t.tabIndex = on ? 0 : -1
+  })
+  document.getElementById('home-products').setAttribute('aria-labelledby', `tab-${cat}`)
   placePill(true)
   const items = [...grid.children]
   const state = RM ? null : Flip.getState(items)
@@ -244,7 +249,7 @@ function shopperChat() {
 /* ---------- 6 · Ending: happy parents, happy babies ---------- */
 function ending() {
   const box = document.querySelector('[data-hearts]')
-  const colors = ['#F2467E', '#FFC83D', '#3DB68A', '#FFFBF2']
+  const colors = ['var(--pink)', 'var(--sun)', 'var(--green)', 'var(--cream)']
   const hearts = Array.from({ length: 16 }, (_, i) => {
     const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg')
     s.setAttribute('viewBox', '0 0 100 100')

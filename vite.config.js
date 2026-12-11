@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
+import { partials } from './build/partials.js'
 
 export default defineConfig({
   base: './',
-  plugins: [tailwindcss()],
+  plugins: [partials(), tailwindcss()],
   build: {
     rollupOptions: {
       input: {

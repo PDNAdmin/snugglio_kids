@@ -12,7 +12,7 @@ import { drawer } from './drawer.js'
 export const RM = reduced()
 export { gsap, ScrollTrigger, animate, toast, cart, lineKey, config, escapeHtml, formatPrice, categoryMeta, scroller, readStorage, writeStorage }
 
-const prodBg = ['#8FE0C8', '#FFE7A8', '#FBD0DE', '#BFE9D6']
+const prodBg = ['var(--tile-mint)', 'var(--tile-sun)', 'var(--tile-pink)', 'var(--tile-sage)']
 const favKey = 'snuglio-favs'
 export const favs = new Set(readStorage(favKey, []))
 
@@ -218,6 +218,8 @@ function morphs() {
 }
 
 export function boot({ home = false } = {}) {
+  // Tells the inline head script the animations are running, so it keeps hidden-until-animated content hidden.
+  window.snuglioReady = true
   // Phones change height as the address bar hides; don't re-measure every scroll animation for that.
   ScrollTrigger.config({ ignoreMobileResize: true })
   morphs()

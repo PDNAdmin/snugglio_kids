@@ -4,20 +4,16 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { SplitText } from 'gsap/SplitText'
 import { DrawSVGPlugin } from 'gsap/DrawSVGPlugin'
 import { Flip } from 'gsap/Flip'
-import { Draggable } from 'gsap/Draggable'
-import { InertiaPlugin } from 'gsap/InertiaPlugin'
 import { MotionPathPlugin } from 'gsap/MotionPathPlugin'
 import Lenis from 'lenis'
 import { animate, press, hover } from 'motion'
 import { config } from '../config.js'
-import { cart } from '../lib/cart.js'
-import { whatsapp, formatPrice } from '../lib/whatsapp.js'
-import { categoryMeta, escapeHtml, plusIcon, tickIcon, base as siteBase } from '../lib/svg.js'
-import { buttonFeel } from '../lib/motion.js'
+import { whatsapp } from '../lib/whatsapp.js'
+import { escapeHtml, base as siteBase } from '../lib/svg.js'
 
-gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin, Flip, Draggable, InertiaPlugin, MotionPathPlugin)
+gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin, Flip, MotionPathPlugin)
 
-export { gsap, ScrollTrigger, SplitText, Flip, Draggable, animate, DrawSVGPlugin }
+export { gsap, ScrollTrigger, SplitText, Flip, animate, DrawSVGPlugin }
 export const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 export const fine = () => matchMedia('(hover: hover) and (pointer: fine)').matches
 
@@ -86,37 +82,6 @@ export function smooth() {
   return lenis
 }
 
-/** Product cards from config, rendered with a variation's own template. */
-export function products(grid, template, count = 4) {
-  const list = config.products.slice(0, count)
-  grid.innerHTML = list.map(p => template({
-    id: escapeHtml(p.id), name: escapeHtml(p.name), cat: p.category,
-    label: (categoryMeta[p.category] ?? categoryMeta.skincare).label,
-    icon: (categoryMeta[p.category] ?? categoryMeta.skincare).icon,
-    price: formatPrice(p.price), plus: plusIcon,
-  })).join('')
-  grid.addEventListener('click', e => {
-    const btn = e.target.closest('[data-add]')
-    if (!btn) return
-    cart.add(btn.closest('[data-id]').dataset.id)
-    btn.innerHTML = tickIcon
-    setTimeout(() => { btn.innerHTML = plusIcon }, 1200)
-    toast('Added to cart')
-  })
-  buttonFeel(grid)
-}
-
-/** Cart count in the header. */
-export function cartCount() {
-  const els = document.querySelectorAll('[data-cart-count]')
-  const set = () => els.forEach(el => { el.textContent = cart.count })
-  set()
-  cart.subscribe(() => {
-    set()
-    if (!reduced()) els.forEach(el => animate(el, { scale: [1, 1.5, 1] }, { type: 'spring', stiffness: 500, damping: 14 }))
-  })
-}
-
 let toastEl
 export function toast(msg) {
   if (!toastEl) {
@@ -141,26 +106,6 @@ export function splitTitles(selector = '[data-split]') {
       scrollTrigger: { trigger: el, start: 'top 85%', once: true },
     })
   })
-}
-
-/** Variation switcher pill (bottom-left). */
-export function switcher(current) {
-  const nav = document.createElement('nav')
-  nav.className = 'v-switch'
-  nav.setAttribute('aria-label', 'Design variations')
-  nav.innerHTML = ['a', 'a2', 'pop'].map(v =>
-    `<a href="./${v}.html" ${v === current ? 'aria-current="page"' : ''}>${v.toUpperCase()}</a>`).join('') +
-    '<a href="./index.html" class="v-all">All</a>'
-  document.body.append(nav)
-}
-
-export function start(current) {
-  photos()
-  links()
-  cartCount()
-  switcher(current)
-  buttonFeel(document)
-  addEventListener('load', () => ScrollTrigger.refresh())
 }
 
 /** Size a single-line element so it fills its parent's width. */

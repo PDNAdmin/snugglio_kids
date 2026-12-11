@@ -13,8 +13,8 @@
   <link rel="icon" href="%BASE_URL%assets/icon-star.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js')</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..100,400..900;1,62..100,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>(function(d){d.classList.add('js');setTimeout(function(){if(!window.snuglioReady)d.classList.remove('js')},3000)})(document.documentElement)</script>
   <script type="module" src="/src/site/main.js"></script>
 </head>
 <body class="vx">
@@ -25,18 +25,8 @@
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9Z"/></symbol>
   </svg>
 
-  <a class="x-skip" href="#shop">Skip to shop</a>
 
-  <header class="x-header" data-header>
-    <a href="#top" class="x-logo" aria-label="Snuglio Kiddies, home"><img src="%BASE_URL%assets/mascot-hero.svg" alt="" width="34" height="34"><span>Snuglio kiddies<small>Baby store</small></span></a>
-    <nav class="x-nav" aria-label="Main">
-      <a href="./shop.html">Shop</a><a href="./shop.html?cat=skincare">Skincare</a><a href="./shop.html?cat=kidswear">Kids wears</a><a href="#shopper">Personal shopper</a><a href="#reviews">Reviews</a>
-    </nav>
-    <div class="x-head-end">
-      <button class="x-cart" type="button" data-cart-open data-cart-target aria-haspopup="dialog" aria-controls="cart" aria-label="Cart, 0 items"><svg class="x-cart-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.1 11.2a1.5 1.5 0 0 1-1.5 1.3H8.1a1.5 1.5 0 0 1-1.5-1.3L5.5 8.5Z" fill="var(--sun)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><b class="x-cart-label">Cart</b><span data-cart-count>0</span></button>
-      <button class="x-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
-    </div>
-  </header>
+  <!-- @header -->
 
 
   <!-- Story rail: the star walks the parent through the page -->
@@ -58,9 +48,9 @@
     <!-- HERO -->
     <section class="x-hero" data-chapter="0">
       <div class="x-strip">
-        <figure class="x-panel" data-panel><img data-photo="kid-1" src="%BASE_URL%photos/kid-1.jpg" alt="Girl in orange dungarees" class="x-cover" style="object-position:50% 30%" fetchpriority="high"></figure>
-        <figure class="x-panel" data-panel><img data-photo="kid-2" src="%BASE_URL%photos/kid-2.jpg" alt="Boy with his hands up" class="x-cover" style="object-position:50% 25%" fetchpriority="high"></figure>
-        <figure class="x-panel" data-panel><img data-photo="kid-5" src="%BASE_URL%photos/kid-5.jpg" alt="Toddler running on grass" class="x-cover" style="object-position:50% 40%" fetchpriority="high"></figure>
+        <figure class="x-panel" data-panel><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 34vw" srcset="%BASE_URL%photos/kid-1-640.webp 640w, %BASE_URL%photos/kid-1.webp 1121w"><img data-photo="kid-1" src="%BASE_URL%photos/kid-1.jpg" alt="Girl in orange dungarees" class="x-cover" style="object-position:50% 30%" fetchpriority="high"></picture></figure>
+        <figure class="x-panel" data-panel><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 34vw" srcset="%BASE_URL%photos/kid-2-640.webp 640w, %BASE_URL%photos/kid-2.webp 1087w"><img data-photo="kid-2" src="%BASE_URL%photos/kid-2.jpg" alt="Boy with his hands up" class="x-cover" style="object-position:50% 25%" fetchpriority="high"></picture></figure>
+        <figure class="x-panel" data-panel><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 34vw" srcset="%BASE_URL%photos/kid-5-640.webp 640w, %BASE_URL%photos/kid-5.webp 1060w"><img data-photo="kid-5" src="%BASE_URL%photos/kid-5.jpg" alt="Toddler running on grass" class="x-cover" style="object-position:50% 40%" fetchpriority="high"></picture></figure>
         <p class="x-stamp" data-stamp>Original from the UK</p>
         <img src="%BASE_URL%assets/mascot-hero.svg" alt="" class="x-hero-star" data-hero-star width="120" height="120">
       </div>
@@ -97,15 +87,15 @@
         </div>
         <div class="x-tiles" data-tiles>
           <a class="x-tile" href="./shop.html?cat=skincare" data-tile>
-            <div class="x-tile-media"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:50% 55%"></div>
+            <div class="x-tile-media"><picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/skincare-640.webp 640w, %BASE_URL%photos/skincare.webp 844w"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:50% 55%"></picture></div>
             <div class="x-tile-copy"><span>01</span><h3>Baby skincare</h3><p>Approved by dermatologists and pediatricians.</p><em>Shop skincare <svg><use href="#arrow"/></svg></em></div>
           </a>
           <a class="x-tile" href="./shop.html?cat=kidswear" data-tile>
-            <div class="x-tile-media"><img data-photo="kidswear" src="%BASE_URL%photos/kidswear.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:50% 35%"></div>
+            <div class="x-tile-media"><picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/kidswear-640.webp 640w, %BASE_URL%photos/kidswear.webp 838w"><img data-photo="kidswear" src="%BASE_URL%photos/kidswear.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:50% 35%"></picture></div>
             <div class="x-tile-copy"><span>02</span><h3>Kids wears</h3><p>Stylish clothes for boys and girls.</p><em>Shop kids wears <svg><use href="#arrow"/></svg></em></div>
           </a>
           <a class="x-tile" href="#shopper" data-tile>
-            <div class="x-tile-media"><img data-photo="shopper" src="%BASE_URL%photos/shopper.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:55% 50%"></div>
+            <div class="x-tile-media"><picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/shopper-640.webp 640w, %BASE_URL%photos/shopper.webp 1254w"><img data-photo="shopper" src="%BASE_URL%photos/shopper.jpg" alt="" class="x-cover" data-inner loading="lazy" style="object-position:55% 50%"></picture></div>
             <div class="x-tile-copy"><span>03</span><h3>Personal shopper</h3><p>Tell us what you need. We shop for it.</p><em>How it works <svg><use href="#arrow"/></svg></em></div>
           </a>
         </div>
@@ -122,7 +112,7 @@
         <p class="x-pin" data-pin-uk aria-hidden="true">UK</p>
         <img src="%BASE_URL%assets/icon-uk-parcel.svg" alt="" class="x-parcel" data-parcel width="90" height="90">
         <div class="x-expand-frame" data-frame>
-          <img data-photo="siblings" src="%BASE_URL%photos/siblings.jpg" alt="Two brothers together" class="x-cover" data-frame-img loading="lazy" style="object-position:50% 35%">
+          <picture><source type="image/webp" sizes="100vw" srcset="%BASE_URL%photos/siblings-640.webp 640w, %BASE_URL%photos/siblings.webp 1000w"><img data-photo="siblings" src="%BASE_URL%photos/siblings.jpg" alt="Two brothers together" class="x-cover" data-frame-img loading="lazy" style="object-position:50% 35%"></picture>
           <div class="x-expand-copy" data-frame-copy>
             <h2 id="uk-title">100% original.<br>From the UK.</h2>
             <p>Every product is authentic and sourced from the UK.</p>
@@ -143,20 +133,20 @@
       </div>
       <div class="x-tabs" role="tablist" aria-label="Product categories" data-tabs>
         <span class="x-tab-pill" data-tab-pill aria-hidden="true"></span>
-        <button type="button" role="tab" class="x-tab" data-tab="all" aria-selected="true">All</button>
-        <button type="button" role="tab" class="x-tab" data-tab="skincare" aria-selected="false">Skincare</button>
-        <button type="button" role="tab" class="x-tab" data-tab="kidswear" aria-selected="false">Kids wears</button>
+        <button type="button" role="tab" class="x-tab" id="tab-all" data-tab="all" aria-selected="true" aria-controls="home-products">All</button>
+        <button type="button" role="tab" class="x-tab" id="tab-skincare" data-tab="skincare" aria-selected="false" aria-controls="home-products" tabindex="-1">Skincare</button>
+        <button type="button" role="tab" class="x-tab" id="tab-kidswear" data-tab="kidswear" aria-selected="false" aria-controls="home-products" tabindex="-1">Kids wears</button>
       </div>
-      <ul class="x-products" data-products aria-live="polite"></ul>
+      <div role="tabpanel" id="home-products" aria-labelledby="tab-all"><ul class="x-products" data-products></ul></div>
       <div class="x-shop-more"><a class="x-btn x-btn-ink" href="./shop.html">See all products <svg><use href="#arrow"/></svg></a></div>
     </section>
 
     <!-- DOCTOR APPROVED: the photo changes with each point -->
     <section class="x-approved" id="approved" data-chapter="4">
       <div class="x-approved-photo">
-        <img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover x-ap" data-ap="0" loading="lazy" style="object-position:50% 55%">
-        <img data-photo="kid-3" src="%BASE_URL%photos/kid-3.jpg" alt="" class="x-cover x-ap" data-ap="1" loading="lazy" style="object-position:50% 30%">
-        <img data-photo="family" src="%BASE_URL%photos/family.jpg" alt="" class="x-cover x-ap" data-ap="2" loading="lazy" style="object-position:50% 30%">
+        <picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/skincare-640.webp 640w, %BASE_URL%photos/skincare.webp 844w"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover x-ap" data-ap="0" loading="lazy" style="object-position:50% 55%"></picture>
+        <picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/kid-3-640.webp 640w, %BASE_URL%photos/kid-3.webp 1086w"><img data-photo="kid-3" src="%BASE_URL%photos/kid-3.jpg" alt="" class="x-cover x-ap" data-ap="1" loading="lazy" style="object-position:50% 30%"></picture>
+        <picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/family-640.webp 640w, %BASE_URL%photos/family.webp 844w"><img data-photo="family" src="%BASE_URL%photos/family.jpg" alt="" class="x-cover x-ap" data-ap="2" loading="lazy" style="object-position:50% 30%"></picture>
         <p class="x-ap-label" data-ap-label aria-hidden="true">Dermatologists</p>
       </div>
       <div class="x-approved-copy">
@@ -190,7 +180,7 @@
     <!-- REVIEWS / ENDING -->
     <section class="x-reviews" id="reviews" data-chapter="6">
       <div class="x-hearts" aria-hidden="true" data-hearts></div>
-      <figure class="x-end-photo" data-end-photo><img data-photo="kid-3" src="%BASE_URL%photos/kid-3.jpg" alt="Baby laughing" class="x-cover" loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="x-end-photo" data-end-photo><picture><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="%BASE_URL%photos/kid-3-640.webp 640w, %BASE_URL%photos/kid-3.webp 1086w"><img data-photo="kid-3" src="%BASE_URL%photos/kid-3.jpg" alt="Baby laughing" class="x-cover" loading="lazy" style="object-position:50% 30%"></picture></figure>
       <p class="x-kicker">Customer reviews</p>
       <p class="x-stars" role="img" aria-label="5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></p>
       <h2 class="x-h2 x-h2-xl" data-split>Happy parents.<br>Happy babies.</h2>
@@ -199,13 +189,7 @@
     </section>
   </main>
 
-  <footer class="x-footer">
-    <p class="x-word" data-word aria-hidden="true">Snuglio</p>
-    <div class="x-foot-row">
-      <span>© 2026 Snuglio Kiddies · Baby store</span>
-      <nav aria-label="Footer"><a href="./shop.html">Shop</a><a href="#shopper">Personal shopper</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
-    </div>
-  </footer>
+  <!-- @footer word -->
 
 </body>
 </html>

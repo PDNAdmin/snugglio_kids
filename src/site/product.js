@@ -9,7 +9,7 @@ boot()
 const $ = (s, r = document) => r.querySelector(s)
 const $$ = (s, r = document) => [...r.querySelectorAll(s)]
 const CATS = { skincare: 'Baby skincare', kidswear: 'Kids wears' }
-const tile = { skincare: '#8FE0C8', kidswear: '#FBD0DE' }
+const tile = { skincare: 'var(--tile-mint)', kidswear: 'var(--tile-pink)' }
 
 const id = new URLSearchParams(location.search).get('id')
 const product = config.products.find(p => p.id === id)

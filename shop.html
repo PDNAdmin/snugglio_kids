@@ -11,8 +11,8 @@
   <link rel="icon" href="%BASE_URL%assets/icon-star.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js')</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..100,400..900;1,62..100,800..900&family=Fredoka:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <script>(function(d){d.classList.add('js');setTimeout(function(){if(!window.snuglioReady)d.classList.remove('js')},3000)})(document.documentElement)</script>
   <script type="module" src="/src/site/shop.js"></script>
 </head>
 <body class="vx s-body">
@@ -26,18 +26,8 @@
     <symbol id="sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
   </svg>
 
-  <a class="x-skip" href="#products">Skip to products</a>
 
-  <header class="x-header" data-header>
-    <a href="./index.html" class="x-logo" aria-label="Snuglio Kiddies, home"><img src="%BASE_URL%assets/mascot-hero.svg" alt="" width="34" height="34"><span>Snuglio kiddies<small>Baby store</small></span></a>
-    <nav class="x-nav" aria-label="Main">
-      <a href="./shop.html" aria-current="page">Shop</a><a href="./shop.html?cat=skincare">Skincare</a><a href="./shop.html?cat=kidswear">Kids wears</a><a href="./index.html#shopper">Personal shopper</a><a href="./index.html#reviews">Reviews</a>
-    </nav>
-    <div class="x-head-end">
-      <button class="x-cart" type="button" data-cart-open data-cart-target aria-haspopup="dialog" aria-controls="cart" aria-label="Cart, 0 items"><svg class="x-cart-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1.1 11.2a1.5 1.5 0 0 1-1.5 1.3H8.1a1.5 1.5 0 0 1-1.5-1.3L5.5 8.5Z" fill="var(--sun)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><b class="x-cart-label">Cart</b><span data-cart-count>0</span></button>
-      <button class="x-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
-    </div>
-  </header>
+  <!-- @header -->
 
   <main class="s-main">
     <!-- Title + categories -->
@@ -51,17 +41,17 @@
       </div>
       <div class="s-cats" role="group" aria-label="Categories" data-cats>
         <button type="button" class="s-cat" data-cat-card="all" aria-pressed="true">
-          <span class="s-cat-media"><img data-photo="kid-4" src="%BASE_URL%photos/kid-4.jpg" alt="" class="x-cover" style="object-position:50% 25%"></span>
+          <span class="s-cat-media"><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 80vw" srcset="%BASE_URL%photos/kid-4-640.webp 640w, %BASE_URL%photos/kid-4.webp 844w"><img data-photo="kid-4" src="%BASE_URL%photos/kid-4.jpg" alt="" class="x-cover" style="object-position:50% 25%"></picture></span>
           <span class="s-cat-copy"><b>All products</b><small data-cat-count="all">0 products</small></span>
           <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
         </button>
         <button type="button" class="s-cat" data-cat-card="skincare" aria-pressed="false">
-          <span class="s-cat-media"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover" style="object-position:50% 55%"></span>
+          <span class="s-cat-media"><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 80vw" srcset="%BASE_URL%photos/skincare-640.webp 640w, %BASE_URL%photos/skincare.webp 844w"><img data-photo="skincare" src="%BASE_URL%photos/skincare.jpg" alt="" class="x-cover" style="object-position:50% 55%"></picture></span>
           <span class="s-cat-copy"><b>Baby skincare</b><small data-cat-count="skincare">0 products</small></span>
           <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
         </button>
         <button type="button" class="s-cat" data-cat-card="kidswear" aria-pressed="false">
-          <span class="s-cat-media"><img data-photo="kidswear" src="%BASE_URL%photos/kidswear.jpg" alt="" class="x-cover" style="object-position:50% 30%"></span>
+          <span class="s-cat-media"><picture><source type="image/webp" sizes="(min-width: 900px) 33vw, 80vw" srcset="%BASE_URL%photos/kidswear-640.webp 640w, %BASE_URL%photos/kidswear.webp 838w"><img data-photo="kidswear" src="%BASE_URL%photos/kidswear.jpg" alt="" class="x-cover" style="object-position:50% 30%"></picture></span>
           <span class="s-cat-copy"><b>Kids wears</b><small data-cat-count="kidswear">0 products</small></span>
           <span class="s-cat-tick" aria-hidden="true"><svg><use href="#check"/></svg></span>
         </button>
@@ -143,6 +133,7 @@
         </aside>
 
         <div class="s-results">
+          <h2 class="sr-only">Products</h2>
           <ul class="x-products s-grid" data-grid></ul>
           <div class="s-empty" data-empty hidden>
             <img src="%BASE_URL%assets/mascot-shopper.svg" alt="" width="180" height="180" loading="lazy">
@@ -164,12 +155,6 @@
     </section>
   </main>
 
-  <footer class="x-footer">
-    <p class="x-word" data-word aria-hidden="true">Snuglio</p>
-    <div class="x-foot-row">
-      <span>© 2026 Snuglio Kiddies · Baby store</span>
-      <nav aria-label="Footer"><a href="./index.html">Home</a><a href="./index.html#shopper">Personal shopper</a><a href="#" data-ig>Instagram</a><a href="#" data-wa="general">WhatsApp</a></nav>
-    </div>
-  </footer>
+  <!-- @footer word -->
 </body>
 </html>
